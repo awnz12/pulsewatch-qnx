@@ -1,0 +1,33 @@
+$ pulsewatch 20
+PulseWatch 1.0 — QNX native IPC vitals monitor
+System: QNX 8.0.0 x86pc, 2 CPU(s), timestamp counter 1497.0 MHz
+Threads (SCHED_FIFO): monitor=15 HR=14 SpO2=11 Temp=9; running 20 s, one status line per second.
+
+[t=  1s] HR  71 bpm | SpO2  98 % | Temp 36.8 C | msgs    6 | IPC RTT avg  242.1 us max  386.5 us | status OK | trace ::::
+[t=  2s] HR  71 bpm | SpO2  98 % | Temp 36.8 C | msgs   10 | IPC RTT avg  226.6 us max  386.5 us | status OK | trace :::::::
+[t=  3s] HR  71 bpm | SpO2  98 % | Temp 36.9 C | msgs   16 | IPC RTT avg  219.4 us max  386.5 us | status OK | trace :::::::::::
+[t=  4s] HR  72 bpm | SpO2  98 % | Temp 36.9 C | msgs   20 | IPC RTT avg  217.9 us max  386.5 us | status OK | trace ::::::::::::::
+[t=  5s] HR  73 bpm | SpO2  98 % | Temp 36.8 C | msgs   26 | IPC RTT avg  228.4 us max  472.1 us | status OK | trace ::::::::::::::::
+[t=  6s] HR  75 bpm | SpO2  98 % | Temp 36.8 C | msgs   30 | IPC RTT avg  229.6 us max  472.1 us | status OK | trace ::::::::::::::::
+[t=  7s] HR  74 bpm | SpO2  98 % | Temp 36.8 C | msgs   35 | IPC RTT avg  225.8 us max  472.1 us | status OK | trace ::::::::::::::::
+[t=  8s] HR  72 bpm | SpO2  98 % | Temp 36.8 C | msgs   40 | IPC RTT avg  222.4 us max  472.1 us | status OK | trace ::::::::::::::::
+[t=  9s] HR  72 bpm | SpO2  98 % | Temp 36.8 C | msgs   45 | IPC RTT avg  223.7 us max  472.1 us | status OK | trace ::::::::::::::::
+[t= 10s] HR  71 bpm | SpO2  98 % | Temp 36.8 C | msgs   50 | IPC RTT avg  219.8 us max  472.1 us | status OK | trace ::::::::::::::::
+[t= 11s] HR 103 bpm | SpO2  98 % | Temp 36.8 C | msgs   55 | IPC RTT avg  220.3 us max  472.1 us | status OK | trace :::::::::::::-=+
+[t= 12s] HR 122 bpm | SpO2  98 % | Temp 36.8 C | msgs   60 | IPC RTT avg  218.4 us max  472.1 us | *** ALARM: HR out of range *** | trace :::::::::-=+*###
+[t= 13s] HR 128 bpm | SpO2  98 % | Temp 36.8 C | msgs   65 | IPC RTT avg  217.7 us max  472.1 us | *** ALARM: HR out of range *** | trace ::::::-=+*###%%%
+[t= 14s] HR 131 bpm | SpO2  98 % | Temp 36.8 C | msgs   70 | IPC RTT avg  217.0 us max  472.1 us | *** ALARM: HR out of range *** | trace ::-=+*###%%%%%@@
+[t= 15s] HR 116 bpm | SpO2  98 % | Temp 36.8 C | msgs   75 | IPC RTT avg  215.5 us max  472.1 us | *** ALARM: HR out of range *** | trace =+*###%%%%%@@%##
+[t= 16s] HR 104 bpm | SpO2  98 % | Temp 36.8 C | msgs   79 | IPC RTT avg  216.1 us max  472.1 us | status OK | trace ###%%%%%@@%##***
+[t= 17s] HR  93 bpm | SpO2  98 % | Temp 36.8 C | msgs   85 | IPC RTT avg  212.6 us max  472.1 us | status OK | trace %%%%@@%##***+++=
+[t= 18s] HR  88 bpm | SpO2  98 % | Temp 36.8 C | msgs   90 | IPC RTT avg  210.5 us max  472.1 us | status OK | trace @@%##***+++=====
+[t= 19s] HR  83 bpm | SpO2  98 % | Temp 36.8 C | msgs   95 | IPC RTT avg  212.2 us max  472.1 us | status OK | trace ##***+++=====---
+[t= 20s] HR  81 bpm | SpO2  97 % | Temp 36.8 C | msgs   99 | IPC RTT avg  213.2 us max  472.1 us | status OK | trace **+++=====------
+
+==== PulseWatch summary ====
+Uptime:            20 s (20 display ticks)
+Messages handled:  99 total (HR 69, SpO2 20, Temp 10)
+IPC round-trip (HR sensor): min 93.9 us  avg 213.2 us  max 472.1 us over 69 MsgSend calls
+Alarm ticks:       4
+Threads (SCHED_FIFO): monitor prio 15, HR prio 14, SpO2 prio 11, Temp prio 9
+PulseWatch done.

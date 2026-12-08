@@ -1,0 +1,6 @@
+# Add this line to your mkqnximage project's  local/snippets/system_files.custom
+# (adjust the host path to where you built ./pulsewatch), then rebuild with:
+#     mkqnximage --clean --noprompt
+# The binary lands at /system/bin/pulsewatch in the guest, which is on PATH.
+
+[uid=0 gid=0 perms=555] bin/pulsewatch=/path/to/pulsewatch-repo/pulsewatch
